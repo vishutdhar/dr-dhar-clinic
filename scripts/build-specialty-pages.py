@@ -341,7 +341,7 @@ PAGES = [
         ],
         "faqs": [
             ("Are all prescribed medicines available at the clinic?", "The pharmacy stocks the medicines the doctor prescribes, and they are available immediately after your consultation."),
-            ("Can I buy medicines without seeing the doctor?", "The pharmacy dispenses medicines prescribed at the clinic. For anything else, ask the clinic on [[PHONE]]."),
+            ("Can I buy medicines without seeing the doctor?", "Ask the clinic on [[PHONE]]."),
             ("How can I pay?", "The clinic accepts cash and all UPI apps."),
             ("Which days is the clinic open?", "[[HOURS]]"),
         ],
