@@ -10,7 +10,7 @@ import json, html, pathlib, datetime, re
 
 ROOT = pathlib.Path(__file__).resolve().parent.parent
 SITE = "https://dranilkumardhar.com"
-CSS_VERSION = "20261114"
+CSS_VERSION = "202611142"
 JS_VERSION = "20261114"   # script.js is browser-cached for a week, like styles.css
 TODAY = datetime.date.today().isoformat()
 
@@ -118,13 +118,13 @@ PAGES = [
         "about_condition": None,
         "sections": [
             ("What a general physician treats",
-             "<p>An internal medicine physician looks after the health of adults as a whole rather than one organ. At this clinic that means fever and infections, respiratory problems such as cough and breathlessness, thyroid disorders, blood pressure, diabetes, heart-related risk, and the general complaints that do not fit a neat label: tiredness, weight change, poor sleep, aches that will not settle.</p><p>When one doctor sees you over time, a problem can be read in the context of your history, your reports and your other medicines, which is the advantage of having a physician rather than a different doctor for each complaint.</p>"),
+             "<p>An internal medicine physician looks after the health of adults as a whole rather than one organ. At this clinic that means fever and infections, respiratory problems, thyroid disorders, blood pressure, diabetes, heart-related risk, and general health issues.</p><p>When one doctor sees you over time, a problem can be read in the context of your history, your reports and your other medicines, which is the advantage of having a physician rather than a different doctor for each complaint.</p>"),
             ("The general check-up",
              "<p>The clinic's general check-up costs <strong>[[FEE]]</strong> and includes a physical examination, blood pressure measurement, fasting and post-meal blood sugar testing, cholesterol screening and a detailed consultation with personalised advice. If you have not seen a doctor in a while, have a family history of diabetes or heart disease, or want a baseline, ask when you book whether the check-up is the right visit for you.</p>"),
             ("What to bring",
              "<p>Any previous medical reports, a list of the medicines you take (or the strips themselves), and, if you have them, recent blood test results. If your check-up includes a fasting blood sugar test, ask the clinic when you book how long to fast and what to do about any medicines you take that morning; do not stop a medicine on your own.</p>"),
             ("When not to wait for an appointment",
-             "<p>Chest pain, sudden weakness or numbness on one side, difficulty speaking, severe breathlessness, or a very high fever with confusion are emergencies. Go to the nearest hospital emergency department rather than waiting for a clinic slot.</p>"),
+             "<p>Chest pain, sudden weakness or numbness on one side, difficulty speaking, severe breathlessness, or confusion with a fever are emergencies. Go to the nearest hospital emergency department rather than waiting for a clinic slot.</p>"),
         ],
         "faqs": [
             ("How do I book a consultation?", "By phone, WhatsApp or SMS on [[PHONE]], with your name and preferred time. The clinic staff confirm the appointment."),
@@ -142,13 +142,13 @@ PAGES = [
         "about_condition": "Diabetes mellitus",
         "sections": [
             ("What diabetes care involves here",
-             "<p>Diabetes is managed over years, not in one visit. The clinic tracks <strong>HbA1c</strong> (the three-month average of your blood sugar) at regular intervals, checks fasting and post-meal sugar, reviews your medicines and adjusts insulin doses when readings call for it. Diet planning is personalised to what you eat.</p><p>Just as important is long-term prevention of complications. Diabetes can affect the heart, kidneys, eyes and feet when sugar stays high for years, and the doctor advises which checks are due, which can help catch problems early. That is the point of regular follow-up.</p>"),
+             "<p>Diabetes is managed over years, not in one visit. The clinic tracks <strong>HbA1c</strong> (the three-month average of your blood sugar) at regular intervals, checks fasting sugar, reviews your medicines and adjusts insulin doses when readings call for it. Diet planning is personalised to what you eat.</p><p>Just as important is long-term prevention of complications. Diabetes can affect the heart, kidneys, eyes and feet when sugar stays high for years, and the doctor advises which checks are due, which can help catch problems early. That is the point of regular follow-up.</p>"),
             ("Who should come",
              "<p>Anyone already diagnosed with diabetes who wants one doctor to follow their control over time. Anyone with symptoms that suggest it: unusual thirst, passing urine often, tiredness, blurred vision, wounds that heal slowly, or unexplained weight loss. And anyone with a strong family history who wants to be screened; the general check-up includes fasting and post-meal blood sugar.</p>"),
             ("What to bring",
              "<p>Your glucometer log if you keep one, recent HbA1c and blood reports, the medicines or insulin you use with their doses, and a note of any low-sugar episodes. If your visit includes a fasting test, ask the clinic when you book how long to fast and what to do about your diabetes medicines or insulin that morning; skipping a meal while on them can drop your sugar too low, so do not decide this alone.</p>"),
             ("The pharmacy on site",
-             "<p>Prescribed medicines and insulin are available from the clinic's own pharmacy immediately after the consultation, so a change in dose does not mean a second trip.</p>"),
+             "<p>Prescribed medicines are available from the clinic's own pharmacy immediately after the consultation, so you do not need an extra trip to an outside chemist.</p>"),
         ],
         "faqs": [
             ("Does Dr. Dhar treat Type 1 as well as Type 2 diabetes?", "Yes. The clinic manages both, including insulin adjustment for patients who use it."),
@@ -200,10 +200,154 @@ PAGES = [
         ],
         "faqs": [
             ("When should I get the flu vaccine?", "Once a year. Ask the clinic about timing for the current season when you book on [[PHONE]]."),
-            ("How do I arrange a vaccination?", "Book by phone, WhatsApp or SMS on [[PHONE]] and say which vaccine you are asking about, so the clinic can confirm it for your visit."),
+            ("How do I arrange a vaccination?", "Book by phone, WhatsApp or SMS on [[PHONE]] and say which vaccine you are asking about."),
             ("What do vaccines cost?", "Ask when you book on [[PHONE]]."),
         ],
         "specialty": "InternalMedicine",
+    },
+    {
+        "slug": "thyroid-doctor-jammu",
+        "title": "Thyroid Doctor in Jammu | Dr. Anil Kumar Dhar",
+        "description": "Thyroid care in Jammu with Dr. Anil Kumar Dhar, MBBS MD DNB, internal medicine physician for 30+ years. Lab collection and pharmacy on site. Canal Road clinic.",
+        "h1": "Thyroid Treatment in Jammu",
+        "lede": "Dr. Anil Kumar Dhar is an internal medicine physician (MBBS, MD, DNB) who treats thyroid disorders at his clinic on Canal Road, Bhagwati Nagar, Jammu. Blood samples are collected at the clinic, and prescribed medicines are available from its own pharmacy.",
+        "about_condition": "Thyroid disease",
+        "sections": [
+            ("How thyroid problems are found and treated",
+             "<p>The thyroid is a small gland in the neck that sets the pace of the body. Too little thyroid hormone slows things down; too much speeds them up. Neither can be judged from symptoms alone; thyroid function is checked with a blood test, read together with the symptoms. A swelling or lump in the neck is a separate matter: it may need a scan even when the blood test is normal.</p><p>Treatment is usually long term, and the right dose can change with time. That is why thyroid care is a matter of regular follow-up rather than a single visit, and why it helps to see one doctor who knows your earlier reports.</p>"),
+            ("Who should come",
+             "<p>Anyone already on thyroid medicine who wants it reviewed. Anyone with complaints that can point to the thyroid: tiredness that does not lift, a change in weight without a reason, feeling cold or hot when others do not, hair fall, a swelling in the neck, or a fast or irregular heartbeat. And anyone with a strong family history of thyroid disease who has not been tested.</p>"),
+            ("What to bring",
+             "<p>Your previous thyroid reports, in order if you can, and the thyroid medicine you take with its dose. Bring your other medicines too, because some affect the thyroid or its tests. Do not stop the medicine or change the dose on your own before the visit.</p>"),
+            ("Thyroid with diabetes or blood pressure",
+             "<p>Many patients have more than one long-term condition. An internal medicine physician looks at them together, so that the treatment for one does not work against another. The clinic also provides <a href=\"/diabetes-doctor-jammu\">diabetes care</a> and <a href=\"/bp-and-heart-care-jammu\">blood pressure and heart care</a>.</p>"),
+            ("Tests and medicines",
+             "<p>Which blood tests are needed depends on your symptoms and your earlier reports. The clinic offers lab collection on site, and prescribed medicines are available from the in-house pharmacy immediately after the consultation.</p>"),
+        ],
+        "faqs": [
+            ("Is Dr. Dhar a thyroid specialist?", "He is an internal medicine physician (MBBS, MD, DNB). Thyroid disorders are among the conditions he treats at the clinic."),
+            ("Can I give the blood sample at the clinic?", "The clinic offers lab collection on site. Ask when you book on [[PHONE]] which tests you need and how to prepare for them."),
+            ("What does a thyroid consultation cost?", "Ask when you book on [[PHONE]]."),
+            ("Which days is the clinic open?", "[[HOURS]]"),
+        ],
+        "specialty": "InternalMedicine",
+        "relies_on": ["thyroid disorders", "Lab Collection Service", "In-house Pharmacy", "diabetes", "hypertension"],
+    },
+    {
+        "slug": "fever-doctor-jammu",
+        "title": "Fever Doctor in Jammu | Dr. Anil Kumar Dhar",
+        "description": "Fever and infection care in Jammu with Dr. Anil Kumar Dhar, MBBS MD DNB, internal medicine physician for 30+ years. Lab collection on site. Canal Road clinic.",
+        "h1": "Fever and Infection Treatment in Jammu",
+        "lede": "Most fevers settle in a few days. Some do not, and those need a doctor to find the cause. Dr. Anil Kumar Dhar, an internal medicine physician (MBBS, MD, DNB), sees adults with fever and infections at his clinic on Canal Road, Bhagwati Nagar, Jammu.",
+        "about_condition": "Fever",
+        "sections": [
+            ("How a fever is assessed",
+             "<p>Fever is a sign, not a diagnosis. What matters is how long it has lasted, how it rises and falls, and what else you feel. When the cause is not clear from that, blood or urine tests may be needed. The clinic offers lab collection on site; ask when you book which tests it can collect.</p><p>Treatment depends on the cause. Antibiotics treat bacterial infections and do not work against viruses, so not every fever needs one. Prescribed medicines are available from the clinic's own pharmacy immediately after the consultation.</p>"),
+            ("When to see the doctor",
+             "<p>A fever that lasts more than two or three days, or one that goes and comes back. Fever with a cough or breathlessness, burning when you pass urine, a rash, or severe headache and body pain. And any fever in an older adult or in someone with diabetes, heart disease, lung disease or a weakened immune system (for example during cancer treatment), for whom an infection can turn serious faster.</p>"),
+            ("What to bring",
+             "<p>A note of your temperature readings and when you took them, the medicines you have already taken for the fever, and any recent reports. Bring the list of medicines you take regularly as well.</p>"),
+            ("Vaccines against typhoid and flu",
+             "<p>Some fevers can be prevented. The clinic offers the typhoid vaccine and the annual flu vaccine for adults; see <a href=\"/vaccination-jammu\">adult vaccination</a>.</p>"),
+            ("When not to wait for an appointment",
+             "<p>Confusion or unusual drowsiness, severe breathlessness, chest pain, a fit, a stiff neck with a severe headache, or bleeding are emergencies, whether the fever is high or mild. Go to the nearest hospital emergency department rather than waiting for a clinic slot.</p>"),
+        ],
+        "faqs": [
+            ("Do I need a blood test for a fever?", "Not always. It depends on your symptoms and the examination. If a test is needed, the clinic offers lab collection on site."),
+            ("Can I get the typhoid vaccine at the clinic?", "Yes. The clinic offers the typhoid vaccine for adults. Book by phone, WhatsApp or SMS on [[PHONE]]."),
+            ("How do I book a consultation?", "By phone, WhatsApp or SMS on [[PHONE]], with your name and preferred time. The clinic staff confirm the appointment."),
+            ("Which days is the clinic open?", "[[HOURS]]"),
+        ],
+        "specialty": "InternalMedicine",
+        "relies_on": ["fever, infections", "Lab Collection Service", "In-house Pharmacy", "annual flu vaccine", "typhoid", "healthcare for adults"],
+    },
+    {
+        "slug": "internal-medicine-physician-jammu-kashmir",
+        "title": "Internal Medicine Doctor, Jammu & Kashmir | Dr. Anil Kumar Dhar",
+        "description": "Dr. Anil Kumar Dhar, MBBS MD DNB, internal medicine physician in Jammu for 30+ years. Patients visit from across Jammu and Kashmir. Lab collection, pharmacy.",
+        "h1": "Internal Medicine Physician in Jammu and Kashmir",
+        "lede": "Dr. Anil Kumar Dhar is an internal medicine physician (MBBS, MD, DNB) who has practised in Jammu for more than 30 years. Patients come to his clinic on Canal Road from Jammu city and from across Jammu and Kashmir, for everyday illness, long-term conditions and health check-ups.",
+        "about_condition": None,
+        "sections": [
+            ("What an internal medicine physician treats",
+             "<p>An internal medicine physician looks after the health of adults as a whole. At this clinic that covers <a href=\"/general-physician-jammu\">general physician care and check-ups</a>, <a href=\"/diabetes-doctor-jammu\">diabetes</a>, <a href=\"/bp-and-heart-care-jammu\">blood pressure and heart care</a>, <a href=\"/thyroid-doctor-jammu\">thyroid disorders</a>, <a href=\"/fever-doctor-jammu\">fever and infections</a>, respiratory problems, and <a href=\"/vaccination-jammu\">adult vaccination</a>.</p>"),
+            ("If you are travelling to the clinic",
+             "<p>To book, call or WhatsApp [[PHONE]] with your name and preferred time; the clinic staff confirm the appointment. Bring your previous reports and the medicines you take, so that the doctor has your full history at the visit.</p><p>The clinic has a lab collection service and its own pharmacy, so a blood sample can be given and prescribed medicines collected at the clinic. The clinic is open at the weekend, which suits patients who cannot travel on a working day.</p>"),
+            ("Where the clinic is",
+             "<p>The address is <strong>[[ADDRESS]]</strong>. If you are coming for the first time, the home page has a Google Maps link for directions, and the reception advises on parking.</p>"),
+            ("Check-ups",
+             "<p>The clinic's general check-up costs <strong>[[FEE]]</strong>. The <a href=\"/general-physician-jammu\">general physician page</a> lists what it covers and what to bring.</p>"),
+            ("At the clinic",
+             "<p>An air-conditioned waiting area, wheelchair access, an in-house pharmacy and a lab collection service. The clinic accepts cash and all UPI apps.</p>"),
+        ],
+        "faqs": [
+            ("Do I need an appointment if I am coming from outside Jammu city?", "Book by phone, WhatsApp or SMS on [[PHONE]], with your name and preferred time. The clinic staff confirm the appointment, so you can confirm the day and time before you travel."),
+            ("Which days is the clinic open?", "[[HOURS]]"),
+            ("Can I get tests and medicines on the same visit?", "The clinic offers lab collection on site, and prescribed medicines are available from the in-house pharmacy after the consultation."),
+            ("Is the clinic wheelchair accessible?", "Yes. The clinic is wheelchair accessible."),
+        ],
+        "specialty": "InternalMedicine",
+        "relies_on": ["Bhagwati Nagar", "Canal Road", "30+ years", "thyroid disorders", "respiratory problems", "fever, infections",
+                      "AC Waiting Area", "Wheelchair Accessible", "In-house Pharmacy", "Lab Collection Service",
+                      "Contact Reception for Parking Advice", "cash payment and all UPI apps"],
+    },
+    {
+        "slug": "longevity-care-jammu",
+        "title": "Longevity Doctor in Jammu | Dr. Anil Kumar Dhar",
+        "description": "Longevity and preventive care in Jammu with Dr. Anil Kumar Dhar, MBBS MD DNB, internal medicine physician for 30+ years. Healthy ageing, check-ups, vaccines.",
+        "h1": "Longevity and Preventive Care in Jammu",
+        "lede": "Longevity care is preventive medicine with a long view: finding the risks to your health early and keeping them under control for years. Dr. Anil Kumar Dhar, an internal medicine physician (MBBS, MD, DNB) with more than 30 years of practice, provides it at his clinic on Canal Road, Bhagwati Nagar, Jammu.",
+        "about_condition": None,
+        "sections": [
+            ("What longevity care means at this clinic",
+             "<p>The clinic's longevity care focuses on healthy ageing, metabolic health, nutritional guidance and stress management. It is not one treatment. It is a way of looking after an adult over many years, so that the common long-term conditions are prevented where they can be, found early where they cannot, and kept under control once they are found.</p><p>No doctor can promise a longer life. What medicine can do is lower the known risks, and that is the aim.</p>"),
+            ("The conditions that matter most",
+             "<p>Some of the largest risks to an adult's health build up without symptoms: raised blood pressure, raised blood sugar and raised cholesterol. Each can be measured, and each can be treated. The clinic provides <a href=\"/bp-and-heart-care-jammu\">blood pressure and heart care</a>, <a href=\"/diabetes-doctor-jammu\">diabetes care</a> and <a href=\"/thyroid-doctor-jammu\">thyroid treatment</a>, and one physician looks at them together.</p>"),
+            ("Where to start",
+             "<p>A baseline is a good place to start. The clinic's general check-up costs <strong>[[FEE]]</strong>; the <a href=\"/general-physician-jammu\">general physician page</a> lists what it covers and what to bring. From the results, the doctor advises what to change, what to treat and when to come back.</p>"),
+            ("Food, activity, sleep and stress",
+             "<p>Medicines are one part of the plan. What you eat, how much you move, how you sleep and how you handle stress all affect blood pressure, sugar and weight. The clinic's longevity care includes nutritional guidance and stress management, with advice fitted to you.</p>"),
+            ("Vaccines for adults",
+             "<p>Preventing infections is part of ageing well, more so for older adults and for people with diabetes, heart disease or lung disease. The clinic offers <a href=\"/vaccination-jammu\">adult vaccination</a>, including the annual flu vaccine and the pneumonia vaccine.</p>"),
+        ],
+        "faqs": [
+            ("Who is longevity care for?", "Any adult who wants to look after their long-term health, with or without an existing condition. It is useful if you have a family history of diabetes or heart disease, or have not had a check-up in a while."),
+            ("Is longevity care a separate treatment?", "No. It is preventive care by an internal medicine physician: check-ups, control of blood pressure, sugar and cholesterol, advice on food and stress, and vaccination."),
+            ("How do I book a consultation?", "By phone, WhatsApp or SMS on [[PHONE]], with your name and preferred time. The clinic staff confirm the appointment."),
+            ("Which days is the clinic open?", "[[HOURS]]"),
+        ],
+        "specialty": "InternalMedicine",
+        "relies_on": ["Longevity Care", "healthy aging", "nutritional guidance", "stress management", "cholesterol screening",
+                      "pneumonia vaccine", "annual flu vaccine", "30+ years"],
+    },
+    {
+        "slug": "in-house-pharmacy-jammu",
+        "title": "Clinic with In-house Pharmacy in Jammu | Dr. Anil Kumar Dhar",
+        "description": "Dr. Anil Kumar Dhar's clinic on Canal Road, Jammu, has its own pharmacy. Prescribed medicines are available immediately after your consultation.",
+        "h1": "In-house Pharmacy at the Clinic in Jammu",
+        "lede": "Dr. Anil Kumar Dhar's clinic on Canal Road, Bhagwati Nagar, Jammu, has its own pharmacy. The medicines the doctor prescribes are available immediately after your consultation, which saves an extra trip to an outside chemist.",
+        "about_condition": None,
+        "sections": [
+            ("How it works",
+             "<p>You see the doctor, and the medicines the doctor prescribes are available at the clinic's pharmacy right after the consultation. If anything about a medicine is not clear, such as when to take it or for how long, ask the doctor.</p>"),
+            ("Why it helps",
+             "<p>You do not have to look for the medicines elsewhere after the visit. That helps patients who find a second stop difficult: older adults, people who are unwell, and people who have travelled to reach the clinic.</p>"),
+            ("Long-term medicines",
+             "<p>Patients with <a href=\"/diabetes-doctor-jammu\">diabetes</a>, <a href=\"/bp-and-heart-care-jammu\">blood pressure</a> or <a href=\"/thyroid-doctor-jammu\">thyroid</a> conditions often take medicines for years, and the dose can change at a follow-up visit. Bring the medicines you take now, or their strips, so that the doctor can check them against the new prescription.</p>"),
+            ("Tests at the clinic",
+             "<p>The clinic also offers a lab collection service, so a blood sample can be given at the clinic when the doctor asks for a test.</p>"),
+            ("Paying",
+             "<p>The clinic accepts cash and all UPI apps.</p>"),
+        ],
+        "faqs": [
+            ("Are all prescribed medicines available at the clinic?", "The pharmacy stocks the medicines the doctor prescribes, and they are available immediately after your consultation."),
+            ("Can I buy medicines without seeing the doctor?", "Ask the clinic on [[PHONE]]."),
+            ("How can I pay?", "The clinic accepts cash and all UPI apps."),
+            ("Which days is the clinic open?", "[[HOURS]]"),
+        ],
+        "specialty": "InternalMedicine",
+        "relies_on": ["In-house Pharmacy", "Fully stocked on-site pharmacy", "immediately after your consultation",
+                      "outside chemist", "Lab Collection Service", "cash payment and all UPI apps"],
     },
 ]
 
@@ -252,7 +396,7 @@ def json_ld(page: dict) -> str:
 
 
 def fill(text: str) -> str:
-    return text.replace("[[FEE]]", FEE).replace("[[PHONE]]", PHONE_DISPLAY).replace("[[HOURS]]", HOURS)
+    return text.replace("[[FEE]]", FEE).replace("[[PHONE]]", PHONE_DISPLAY).replace("[[HOURS]]", HOURS).replace("[[ADDRESS]]", html.escape(ADDRESS_LINE))
 
 
 def render(page: dict) -> str:
@@ -395,8 +539,11 @@ def render(page: dict) -> str:
                         <li><a href="/diabetes-doctor-jammu">Diabetes Care</a></li>
                         <li><a href="/bp-and-heart-care-jammu">Heart &amp; BP Care</a></li>
                         <li><a href="/vaccination-jammu">Adult Vaccination</a></li>
-                        <li><a href="/#services">Longevity Care</a></li>
-                        <li><a href="/#services">In-house Pharmacy</a></li>
+                        <li><a href="/thyroid-doctor-jammu">Thyroid Treatment</a></li>
+                        <li><a href="/fever-doctor-jammu">Fever &amp; Infections</a></li>
+                        <li><a href="/internal-medicine-physician-jammu-kashmir">Physician for Jammu and Kashmir</a></li>
+                        <li><a href="/longevity-care-jammu">Longevity Care</a></li>
+                        <li><a href="/in-house-pharmacy-jammu">In-house Pharmacy</a></li>
                     </ul>
                 </div>
                 <div class="footer-col">
